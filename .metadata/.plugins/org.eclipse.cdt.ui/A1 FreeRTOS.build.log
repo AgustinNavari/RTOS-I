@@ -1,0 +1,10 @@
+21:41:47 **** Build of configuration Debug for project A1 FreeRTOS ****
+make -j20 all 
+arm-none-eabi-size  A1\ FreeRTOS.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20656	     16	  18024	  38696	   9728	A1 FreeRTOS.elf
+Finished building: default.size.stdout
+ 
+
+21:41:48 Build Finished. 0 errors, 0 warnings. (took 565ms)
+
